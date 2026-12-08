@@ -1,0 +1,12 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+
+# Python, if render scripts are ever mirrored into this repo
+__pycache__/
+*.pyc
+
+# Local archives, staging and intake originals never belong in the public repo
+*.zip
+google_drive/
+uploads/
